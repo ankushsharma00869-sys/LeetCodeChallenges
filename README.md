@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/ankushsharma00869-sys/LeetCodeChallenges/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/ankushsharma00869-sys/LeetCodeChallenges/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/ankushsharma00869-sys/LeetCodeChallenges/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/ankushsharma00869-sys/LeetCodeChallenges/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ankushsharma00869-sys/LeetCodeChallenges/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0877-stone-game](https://github.com/ankushsharma00869-sys/LeetCodeChallenges/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/ankushsharma00869-sys/LeetCodeChallenges/tree/master/0904-fruit-into-baskets) |
@@ -139,10 +140,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/ankushsharma00869-sys/LeetCodeChallenges/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/ankushsharma00869-sys/LeetCodeChallenges/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/ankushsharma00869-sys/LeetCodeChallenges/tree/master/0234-palindrome-linked-list) |
+| [0739-daily-temperatures](https://github.com/ankushsharma00869-sys/LeetCodeChallenges/tree/master/0739-daily-temperatures) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ankushsharma00869-sys/LeetCodeChallenges/tree/master/0042-trapping-rain-water) |
+| [0739-daily-temperatures](https://github.com/ankushsharma00869-sys/LeetCodeChallenges/tree/master/0739-daily-temperatures) |
 ## Simulation
 |  |
 | ------- |
